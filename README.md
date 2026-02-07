@@ -32,7 +32,29 @@ This project contains a Python-based tool designed to simulate Denial-of-Service
 
 \## Usage
 
+This tool is designed to be run from the command line.
 
+
+
+\*\*Prerequisites:\*\*
+
+\*   Python 3.x installed.
+
+
+
+\*\*Ethical Testing Note:\*\*
+
+Before running, ensure you have a safe, isolated target environment. A simple way to test locally is to install a local web server (e.g., Apache, Nginx, or even a simple Python HTTP server) on your own machine and target `127.0.0.1`.
+
+
+
+\*\*Running a simple Python HTTP server for testing:\*\*
+
+You can quickly start a basic HTTP server in any directory by running:
+
+```bash  
+
+python -m http.server 8080  
 
 
 
